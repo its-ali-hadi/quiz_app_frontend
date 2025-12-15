@@ -84,7 +84,7 @@ The database consists of the following core tables:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/quiz-app.git
+git clone https://github.com/its-ali-hadi/quiz-app.git
 cd quiz-app
 ```
 
@@ -174,11 +174,11 @@ To access admin features, you can use the seeded admin account (created on DB in
 
 | Login Page | Quiz Interface |
 |:---:|:---:|
-| ![Login](placeholder-login.png) | ![Quiz](placeholder-quiz.png) |
+| ![soon...](placeholder-login.png) | ![soon...](placeholder-quiz.png) |
 
 | Dashboard | Results Analysis |
 |:---:|:---:|
-| ![Dashboard](placeholder-dashboard.png) | ![Results](placeholder-results.png) |
+| ![soon...](placeholder-dashboard.png) | ![soon...](placeholder-results.png) |
 
 ---
 
